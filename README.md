@@ -1,4 +1,4 @@
-# Premium Dark-Mode Desktop Calculator
+# Premium Dark-Mode Desktop Calculator by Dhawani
 
 A highly aesthetic, native desktop calculator built using Python and the standard `tkinter` GUI framework. The application features a sleek dark theme, responsive grid resizing, interactive hover and active button states, calculation history, and complete physical keyboard mapping with click animations.
 

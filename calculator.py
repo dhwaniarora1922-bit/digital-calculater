@@ -4,7 +4,7 @@ from tkinter import messagebox
 class CalculatorApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Premium Calculator")
+        self.root.title("Premium Calculator by dhawani")
         
         # Set window size and minimum size for usability
         self.root.geometry("340x520")
